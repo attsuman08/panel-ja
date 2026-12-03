@@ -6,4 +6,6 @@ const ScrollArea = forwardRef<HTMLDivElement, ScrollAreaProps>(({ ...rest }, ref
   return <MantineScrollArea ref={ref} {...rest} />;
 });
 
-export default makeComponentHookable(ScrollArea);
+export default makeComponentHookable(ScrollArea, {
+  Autosize: MantineScrollArea.Autosize,
+});
